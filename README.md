@@ -14,6 +14,7 @@
 <p align="center">
   <img src="https://img.shields.io/github/actions/workflow/status/Ravi6277/SIH_2026_project_Sahaay/deploy.yml?branch=main&label=Pages%20deployment&logo=githubactions&logoColor=white" alt="Pages deployment status" />
   <img src="https://img.shields.io/github/last-commit/Ravi6277/SIH_2026_project_Sahaay?logo=git&logoColor=white" alt="Last commit" />
+  <img src="https://img.shields.io/github/license/Ravi6277/SIH_2026_project_Sahaay?logo=apache&logoColor=white" alt="Apache License 2.0" />
   <img src="https://img.shields.io/badge/React-Vite-646CFF?logo=react&logoColor=white" alt="React and Vite" />
   <img src="https://img.shields.io/badge/FastAPI-Python-009688?logo=fastapi&logoColor=white" alt="FastAPI and Python" />
 </p>
@@ -192,7 +193,7 @@ SAHAAY is a hackathon/prototype codebase. It is not a medical device and must no
 
 ## License
 
-No license has been declared yet. Add a license before distributing or reusing the project outside its intended hackathon or demonstration context.
+This project is licensed under the [Apache License 2.0](LICENSE). See the license file for the full terms, permissions, conditions, and limitations.
 
 <p align="center">
   <a href="https://Ravi6277.github.io/SIH_2026_project_Sahaay/"><strong>Launch SAHAAY</strong></a>
