@@ -106,7 +106,6 @@ Data and AI workspace
 | --- | --- |
 | [`src/`](src/) | Main React/Vite frontend source |
 | [`backend/`](backend/) | FastAPI API, services, models, repositories, migrations, and tests |
-| [`extractedHokai/`](extractedHokai/) | AI symptom-analysis service workspace |
 | [`data-engineering/`](data-engineering/) | Pipelines, analytics, data quality, and operations |
 | [`docs/`](docs/) | FHIR mappings and technical documentation |
 | [`public/`](public/) | Static assets and landing-page resources |
